@@ -1,0 +1,8 @@
+Model,Test_AUC,Test_F1,Test_Recall
+Random Forest,0.923,,
+XGBoost,0.9282,,
+CatBoost,0.9329,,
+SVM,0.8424,,
+ANN,0.8666,,
+Stacked Ensemble (0.5),0.9225,0.5946,0.5301
+Stacked Ensemble (optimal thresh),0.9225,0.6587,0.6627

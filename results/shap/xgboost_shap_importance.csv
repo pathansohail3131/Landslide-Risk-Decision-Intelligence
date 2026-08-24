@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+dist_road,1.999528
+aspect_sin,0.95985997
+rainfall,0.9245792
+aspect_cos,0.776706
+slope,0.6818997
+SPI,0.49689248
+dist_fault,0.4639785
+elevation,0.44422406
+dist_drainage,0.38470045
+NDVI,0.2934254
+lithology,0.238325
+profile_curv,0.15351224
+TWI,0.1223718
+LULC,0.10394366
+plan_curv,0.09878946

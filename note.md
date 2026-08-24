@@ -1,0 +1,22 @@
+Landslide inventory: GSI Bhusanket portal, "Landslide Inventory (Field Validated)" PDF, downloaded [today's date]. 523 Uttara Kannada records extracted → 454 verified after taluk cross-check. 2 points ~900m outside boundary, kept (boundary precision, not data error).
+
+Note for your report's limitations section (worth writing down now): this factor is a DEM-derived structural-lineament proxy rather than field-mapped fault data, since no field-validated fault/lineament map exists for this district at usable resolution — an honest, defensible substitution, and one several reviewed papers implicitly make too when they don't specify their lineament source clearly
+
+Rainfall was derived from CHIRPS (5-year mean, 2019–2023) via Google Earth Engine rather than IMD gridded data, due to portal access constraints. CHIRPS is known to underestimate orographic rainfall in high-relief terrain; absolute values may be conservative relative to IMD ground-station records, though the spatial pattern (relative wet/dry zones across the district) remains usable for susceptibility modelling.
+
+Data collection: fully closed out
+
+A quick recap of what you actually built today, in one place, since it's worth seeing the whole arc:
+
+Landslide inventory: 523 GSI field-validated records → 454 after taluk cross-verification → 452 after boundary/raster-coverage cleanup
+Non-landslide samples: 4,536 slope-stratified, buffer-excluded → 4,523 after cleanup
+14 conditioning factors, every single one individually derived, verified, and debugged: elevation, slope, aspect, plan/profile curvature, TWI, SPI, distance to drainage/roads/faults, NDVI, LULC, lithology, rainfall
+Real bugs caught and fixed along the way: nodata-edge slope artifacts, a broken streams/distance mask, grid misalignment across three separate layers, an anomalous rainfall year, and two rounds of leftover nodata/NaN rows — every one diagnosed with an actual explanation, not just patched blindly
+
+One small thing worth noting for your report (not a problem, just accuracy): dropping those 35 duplicate coordinate rows pulled your positive class down from 452 to 417, which shifted your ratio slightly from 1:10 to 1:10.85. Still well within the range used across your reviewed literature (several papers used ratios anywhere from 1:1 to 1:10+), so no action needed — just note the final 417:4,523 split accurately in your methodology rather than the earlier 452 figure.
+
+"dist_road emerged as the dominant SHAP feature. This factor plausibly reflects two overlapping phenomena: (1) genuine slope destabilization from road-cutting, a well-documented landslide trigger in Western Ghats terrain, and (2) inventory accessibility bias inherent to field-validated landslide databases, where landslides in remote, roadless terrain are systematically under-recorded. The two effects cannot be fully disentangled with the available data; this is a recognized limitation in landslide susceptibility literature relying on field-surveyed inventories rather than exhaustive remote-sensing-based mapping."
+
+lithology = -1 is only mildly positive — it's actually class 1 that carries the highest positive contribution, not -1. Class -1 does sit above zero and above most other classes, so there's still some support for "unclassified coastal lithology is somewhat riskier than average," but it's nowhere near the dominant story we hypothesized from the raw label-rate finding on Day 0. The bigger and clearer finding here is actually the opposite direction: lithology classes 3 and especially 4 are strongly protective (pushing predicted risk down) — that's arguably the more important, more confidently stated lithology finding for your report, not the -1 hypothesis.
+
+This is a good example of why we check rather than assume: the raw label rate (Day 0) and the model's learned SHAP contribution (Day 9) aren't always telling the same story, because SHAP reflects the factor's contribution holding other correlated factors constant, while the raw rate doesn't control for anything. Worth stating precisely: "While unclassified/coastal lithology (-1) showed an elevated raw positive rate in exploratory analysis, SHAP analysis indicates its independent contribution to model risk output is modest; lithology classes 3 and 4 emerged as the more substantial (protective) drivers once other factors are accounted for."

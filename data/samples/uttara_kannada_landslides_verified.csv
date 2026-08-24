@@ -1,0 +1,468 @@
+gsi_sno,latitude,longitude,slide_name,district,taluk,material,movement_type,initiation_year,history_date,taluk_in_official_UK_list,label
+5950,14.167197,74.493886,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5951,14.170025,74.713867,1.2Km Surimane,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5955,14.195433,74.52785,AdUTTal,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5961,14.218883,74.542164,Hinnur 1,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5962,14.219406,74.537361,Hinnur,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5965,14.221556,74.589669,Magod 1,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5966,14.222208,74.590919,Magod 2,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5967,14.222972,74.586583,Magod,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5968,14.223481,74.662131,Nagarbastikere,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5969,14.225842,74.495886,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5970,14.226167,74.531,Devar Gazni,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5971,14.226761,74.528025,Gazni,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5972,14.226983,74.528033,Gazni 1,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5973,14.228011,74.596661,Kachodi,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5977,14.2295,74.668589,ChaturmUTTha Basti 1,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5978,14.229553,74.669067,ChaturmUTTha Basti,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5979,14.229953,74.609153,Samsi,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5980,14.230039,74.448117,,Uttar Kannada,Honavar,Rock,Slide,,,True,1
+5981,14.230194,74.527528,Gazni 2,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5982,14.230747,74.671167,Heggargadde,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5983,14.231456,74.567189,Masabag,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5984,14.231603,74.828039,Jogin Math,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+5985,14.231622,74.461761,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5986,14.231828,74.811747,Jog fall PWD,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+5987,14.232933,74.813011,0.3Km NE of Jog falls,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+5988,14.234739,74.812519,0.3Kog falls,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+5989,14.235144,74.812119,0.4Km N of Jog falls,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+5990,14.236508,74.495106,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5991,14.236778,74.446892,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5992,14.237869,74.447461,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5993,14.237903,74.596992,Upponi 1,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+5994,14.238231,74.447914,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5995,14.238522,74.448597,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5996,14.238533,74.449397,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5997,14.238608,74.4827,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5998,14.238939,74.457739,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+5999,14.240242,74.594225,Upponi,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6000,14.241386,74.456125,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6001,14.2422,74.452914,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6002,14.243736,74.655083,Hulegar 2,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6003,14.245403,74.657461,Hulegar,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6004,14.245425,74.576367,Allanki 2,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6005,14.245444,74.577111,,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6006,14.2457,74.656542,Hulegar 1,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6007,14.246047,74.572294,Allanki,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6008,14.246194,74.57425,Allanki 1,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6009,14.246953,74.485958,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6010,14.248083,74.67205,Hulegar 3,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6011,14.248139,74.653167,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6012,14.253694,74.807056,Mavingundi,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+6013,14.255972,74.793972,Tummaragadde,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6014,14.255972,74.857861,Bidrakan,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+6015,14.256472,74.671222,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6016,14.258972,74.671472,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6017,14.264111,74.540111,,Uttar Kannada,Honavar,Soil,Slide,,,True,1
+6018,14.265528,74.757444,Bare Gudda,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6019,14.267583,74.680056,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6020,14.268222,74.7575,Bare Gudda,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+6021,14.26875,74.684222,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6022,14.269167,74.683833,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6023,14.270972,74.687694,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6024,14.271194,74.691222,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6025,14.273333,74.702722,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6026,14.274,74.697944,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6027,14.274306,74.699056,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6028,14.274694,74.7085,,Uttar Kannada,Honavar,Rock,Fall,,,True,1
+6029,14.274694,74.7085,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6030,14.275111,74.732028,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6031,14.275389,74.527528,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6032,14.275444,74.72725,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6033,14.275722,74.721861,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6034,14.27625,74.720667,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6035,14.277111,74.737833,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6036,14.277111,74.719833,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6037,14.277111,74.729917,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6038,14.277611,74.737139,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6039,14.277917,74.734278,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6040,14.279333,74.715583,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6041,14.279917,74.716917,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6042,14.283833,74.520778,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6043,14.284694,74.729694,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6044,14.286172,74.448842,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6045,14.286222,74.511278,,Uttar Kannada,Honavar,Rock,Fall,,,True,1
+6046,14.28725,74.686306,,Uttar Kannada,Honavar,Rock,Slide,,,True,1
+6047,14.288222,74.6915,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6048,14.28825,74.692472,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6049,14.288722,74.542278,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6050,14.288833,74.693306,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6051,14.290722,74.701028,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6052,14.291778,74.695083,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6053,14.293111,74.696556,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6054,14.294267,74.442725,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6055,14.297,74.475506,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6056,14.297014,74.471497,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6057,14.297056,74.472044,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6058,14.297567,74.475619,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6059,14.298681,74.475822,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6060,14.301492,74.487336,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6061,14.303511,74.483756,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6062,14.304397,74.486889,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6063,14.306669,74.491472,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6064,14.332056,74.545861,,Uttar Kannada,Honavar,Rock,Slide,,,True,1
+6065,14.334578,74.435539,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6066,14.337917,74.567028,,Uttar Kannada,Honavar,Rock,Slide,,,True,1
+6067,14.349944,74.508361,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6068,14.350194,74.507242,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6069,14.350817,74.433283,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6070,14.3521,74.449561,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6071,14.357747,74.4182,,Uttar Kannada,Honavar,Debris,Slide,,,True,1
+6072,14.368361,74.410456,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6073,14.389433,74.431697,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6074,14.389806,74.665028,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6075,14.391972,74.662222,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6076,14.396889,74.664222,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6077,14.397139,74.666472,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6078,14.397333,74.665833,,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6079,14.407583,74.449869,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6080,14.411639,74.434944,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6081,14.420217,74.414311,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6082,14.430736,74.40605,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6083,14.435161,74.404422,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6084,14.435217,74.471117,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6085,14.437611,74.478415,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6086,14.438194,74.786167,West of Matalmane,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6087,14.438631,74.479369,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6088,14.438972,74.787028,West of Matalmane,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6089,14.439564,74.467028,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6090,14.439661,74.479758,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6091,14.440903,74.468294,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6092,14.442389,74.785417,Anmod-Mollem Ghat road,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6093,14.442861,74.785889,Balahalli,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6094,14.443583,74.469028,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6095,14.443583,74.783861,Balahalli,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6096,14.443778,74.468528,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6097,14.452075,74.450083,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6098,14.452544,74.447486,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6099,14.452594,74.447908,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6100,14.453331,74.452339,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6101,14.454286,74.485383,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6102,14.454528,74.778833,Hantikuli,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+6103,14.455586,74.471689,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6104,14.455597,74.482706,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6105,14.459444,74.777139,Hendur,Uttar Kannada,Siddapur,Soil,Flow,,,True,1
+6106,14.461056,74.753222,Heggarbail,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6107,14.467861,74.803083,Balesar,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6108,14.470769,74.459786,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6109,14.471861,74.77525,Kamkar,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6110,14.474,74.775167,Nelemav,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6111,14.474361,74.776611,Nelemav,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6112,14.47875,74.807306,South of Balur,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+6113,14.480294,74.4378,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6114,14.480294,74.4378,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6115,14.481,74.877056,Nanikatta,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6116,14.486453,74.495181,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6117,14.487181,74.494575,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6118,14.490544,74.496694,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6119,14.49075,74.772639,North of Herur,Uttar Kannada,Siddapur,Soil,Slide,,,True,1
+6120,14.4945,74.80475,Yelugar,Uttar Kannada,Siddapur,Debris,Slide,,,True,1
+6121,14.5,74.81,Yelugar village,Uttara Kannada,Siddapur,Debris,Slide,2020.0,,True,1
+6122,14.5,74.77,Tattikai village,Uttara Kannada,Siddapur,Soil,Slide,2000.0,,True,1
+6123,14.504106,74.361631,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6124,14.504397,74.362122,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6125,14.509406,74.526333,Hanta,Uttar Kannada,Kumta,Soil,Slide,,,True,1
+6126,14.51,74.8,Guddetata village,Uttara Kannada,Siddapur,Soil,Slide,2019.0,,True,1
+6127,14.51,74.8,Kanchimane village,Uttara Kannada,Siddapur,Soil,Slide,2020.0,,True,1
+6128,14.51,74.79,Halligeri village,Uttara Kannada,Siddapur,Soil,Slide,,,True,1
+6129,14.51,74.83,Kansur village,Uttara Kannada,Siddapur,Soil,Slide,2020.0,,True,1
+6130,14.51,74.84,Kansur village,Uttara Kannada,Siddapur,Soil,Slide,2020.0,,True,1
+6131,14.51,74.82,Keremane village,Uttara Kannada,Siddapur,Debris,Slide,2020.0,,True,1
+6132,14.51,74.82,Keremane village,Uttara Kannada,Siddapur,Debris,Slide,2020.0,,True,1
+6133,14.51,74.82,"Sankadamane, Yelgar Mane",Uttara Kannada,Siddapur,Soil,Slide,2019.0,,True,1
+6134,14.51,74.81,Dantekal village,Uttara Kannada,Siddapur,Debris,Slide,2019.0,,True,1
+6135,14.51,74.81,Dantekal village,Uttara Kannada,Siddapur,Debris,Slide,2019.0,,True,1
+6136,14.51,74.81,Dantekal village,Uttara Kannada,Siddapur,Soil,Slide,2020.0,,True,1
+6137,14.51,74.81,Dantekal village,Uttara Kannada,Siddapur,Soil,Slide,2020.0,,True,1
+6138,14.51,74.82,Mukktakai village,Uttara Kannada,Siddapur,Soil,Slide,2019.0,,True,1
+6139,14.51,74.83,Mukktakai village,Uttara Kannada,Siddapur,Soil,Slide,2019.0,,True,1
+6140,14.51,74.81,Dantekal,Uttara Kannada,Siddapur,Soil,Slide,2017.0,,True,1
+6141,14.51,74.78,Bitgod village,Uttara Kannada,Siddapur,Soil,Slide,2019.0,,True,1
+6142,14.51,74.88,Shelur village,Uttara Kannada,Siddapur,Debris,Slide,,,True,1
+6143,14.513489,74.411117,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6144,14.513489,74.411117,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6145,14.517317,74.409617,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6146,14.517933,74.409533,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6147,14.52,74.79,North of Halligeri village,Uttara Kannada,Siddapur,Soil,Slide,2019.0,,True,1
+6148,14.52,74.84,Kansur village,Uttara Kannada,Siddapur,Debris,Slide,2017.0,,True,1
+6149,14.52,74.84,Kansur village,Uttara Kannada,Siddapur,Debris,Slide,2017.0,,True,1
+6150,14.52,74.81,Kodsinge village,Uttara Kannada,Siddapur,Soil,Slide,,,True,1
+6151,14.52,74.88,Kudlemane village,Uttara Kannada,Siddapur,Debris,Slide,2019.0,,True,1
+6152,14.522436,74.566222,West of Devimane,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6153,14.522492,74.576103,Devimane,Uttar Kannada,Sirsi,Debris,Slide,,,True,1
+6154,14.52535,74.561575,West of Devimane,Uttar Kannada,Kumta,Soil,Slide,,,True,1
+6155,14.527781,74.631389,Arge,Uttar Kannada,Sirsi,Soil,Slump,,,True,1
+6156,14.53,74.8,Doddamanekere village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6157,14.53,74.83,Jananalli village,Uttara Kannada,Sirsi,Soil,Slide,,,True,1
+6158,14.53,74.85,Gattikai village,Uttara Kannada,Siddapur,Soil,Slide,,,True,1
+6159,14.53,74.85,Iragoppa village,Uttara Kannada,Siddapur,Soil,Slide,2019.0,,True,1
+6160,14.53,74.76,Sappurti village,Uttara Kannada,Sirsi,Soil,Slide,,,True,1
+6161,14.530608,74.644547,Kasage,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6162,14.536633,74.349539,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6163,14.538083,74.398733,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6164,14.54,74.8,Tataguni village,Uttara Kannada,Sirsi,Debris,Slide,2018.0,,True,1
+6165,14.54,74.82,Ajjibail village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6166,14.54,74.82,Chalagdde village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6167,14.54,74.79,Tudguni village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6168,14.54,74.79,Tudguni village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6169,14.54,74.83,Ajibail village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6170,14.54,74.84,Misgundli village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6171,14.5449,74.442217,,Uttar Kannada,Kumta,Rock,Fall,,,True,1
+6172,14.547444,74.702506,Chakdi,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6173,14.547444,74.7025,Chakdi,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6174,14.552222,74.768611,Hendur,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6175,14.56,74.88,Marathekoppa village,Uttara Kannada,Sirsi,Soil,Slide,,,True,1
+6176,14.57,74.86,Kulave village,Uttara Kannada,Sirsi,Soil,Slide,,,True,1
+6177,14.576556,74.383556,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6178,14.576889,74.383556,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6179,14.577564,74.557517,Nagagadde,Uttar Kannada,Kumta,Soil,Slide,,,True,1
+6180,14.58,74.87,Tarkanalli village,Uttara Kannada,Sirsi,Debris,Slide,,,True,1
+6181,14.58025,74.382819,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6182,14.580583,74.38275,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6183,14.581078,74.382472,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6184,14.581617,74.372433,,Uttar Kannada,Kumta,Debris,Slide,,,True,1
+6185,14.583333,74.35,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6186,14.59155,74.35905,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6187,14.5932,74.360217,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6188,14.6,74.77,Ajbail Village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6189,14.601428,74.367167,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6190,14.602008,74.367908,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6191,14.602117,74.363667,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6192,14.603067,74.380464,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6193,14.604,74.35775,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6194,14.60555,74.361867,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6195,14.60605,74.3619,,Uttar Kannada,Ankola,Rock,Fall,,,True,1
+6196,14.608483,74.3607,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6197,14.60875,74.360183,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6198,14.609133,74.688339,Hakkigadde,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6199,14.613297,74.554911,West of Vaddi,Uttar Kannada,Ankola,Debris,Slump,,,True,1
+6200,14.61335,74.357433,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6201,14.613467,74.35745,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6202,14.61375,74.35795,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6203,14.613833,74.306,,Uttar Kannada,Ankola,Rock,Slide,,,True,1
+6204,14.614033,74.305017,,Uttar Kannada,Ankola,Rock,Slide,,,True,1
+6205,14.61505,74.357683,,Uttar Kannada,Ankola,Rock,Slide,,,True,1
+6206,14.615669,74.555067,West of Vaddi,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6207,14.615761,74.557853,Vaddi,Uttar Kannada,Ankola,Soil,Slump,,,True,1
+6208,14.63,74.91,Byagadde village,Uttara Kannada,Sirsi,Soil,Slide,2020.0,,True,1
+6209,14.63,74.87,NE of Else village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6210,14.64,74.8,Kerllakoppa village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6211,14.65,74.8,Devarkoppa Village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6212,14.66,74.83,Taragod village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6213,14.66,74.84,Dasangadde village,Uttara Kannada,Sirsi,Soil,Slide,2020.0,,True,1
+6214,14.67,74.85,Taragod village,Uttara Kannada,Sirsi,Soil,Slide,2020.0,,True,1
+6215,14.67,74.85,Taragod village,Uttara Kannada,Sirsi,Soil,Slide,2020.0,,True,1
+6216,14.67,74.85,Kumbrigadde village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6217,14.672017,74.310767,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6218,14.672233,74.311217,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6219,14.685267,74.3762,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6220,14.685386,74.409675,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6221,14.68815,74.3545,,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6222,14.688317,74.353283,,Uttar Kannada,Ankola,Rock,Fall,,,True,1
+6223,14.69,74.82,Agsala Village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6224,14.69,74.9,Babankatte village,Uttara Kannada,Sirsi,Soil,Subsidence,2019.0,,True,1
+6225,14.69,74.82,Gaddigehole-Agsale village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6226,14.6909,74.343717,,Uttar Kannada,Ankola,Rock,Slide,,,True,1
+6227,14.7,74.82,Bhairumbe Village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6228,14.7,74.88,Boppanalli village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6229,14.7,74.88,Boppanalli village,Uttara Kannada,Sirsi,Debris,Slide,2020.0,,True,1
+6230,14.7,74.84,Gadkai village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6231,14.7,74.91,Duminsare village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6232,14.71,74.81,"Kerekoppa, Agsale village",Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6233,14.71,74.83,East of Mulgol village,Uttara Kannada,Sirsi,Debris,Slide,,,True,1
+6234,14.71,74.84,Belale village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6235,14.72,74.78,Kodigar village,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6236,14.73,74.75,Ambalike village,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6237,14.73,74.82,Near Sonda Cross,Uttara Kannada,Sirsi,Debris,Slide,2019.0,,True,1
+6238,14.73,74.88,Bailgadde village,Uttara Kannada,Sirsi,Soil,Flow,2019.0,,True,1
+6239,14.73,74.89,Bailgadde village,Uttara Kannada,Sirsi,Soil,Slide,,,True,1
+6240,14.734722,74.680556,East of Kanmuski,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6241,14.73525,74.678889,Kanmuski,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6242,14.738889,74.674258,Anmod-Mollem Ghat road,Uttar Kannada,Sirsi,Soil,Slide,,,True,1
+6243,14.74,74.82,Near Sonda Cross,Uttara Kannada,Sirsi,Soil,Slide,2019.0,,True,1
+6244,14.743333,74.665833,West of Kanmuski,Uttar Kannada,Sirsi,Debris,Slide,,,True,1
+6245,14.743611,74.651472,West of Kanmuski,Uttar Kannada,Sirsi,Debris,Slide,,,True,1
+6246,14.744167,74.580833,North East of Bidaratale,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6247,14.744972,74.663611,West of Kanmuski,Uttar Kannada,Sirsi,Debris,Slide,,,True,1
+6248,14.746339,74.662003,West of Kanmuski,Uttar Kannada,Sirsi,Debris,Slide,,,True,1
+6249,14.746378,74.250608,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6250,14.746444,74.250233,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6251,14.746661,74.250747,,Uttar Kannada,Karwar,Rock,Fall,,,True,1
+6252,14.746788,74.250685,,Uttar Kannada,Karwar,Rock,Slide,,,True,1
+6253,14.746861,74.250008,,Uttar Kannada,Karwar,Rock,Fall,,,True,1
+6254,14.747278,74.560556,West of Kanmuski,Uttar Kannada,Ankola,Debris,Slide,,,True,1
+6255,14.75,74.86,Hemmadi village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6256,14.76,74.8,Kummanmane village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6257,14.76,74.81,Kummanmane village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6258,14.76,74.81,Kummanmane village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6259,14.761667,74.191572,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6260,14.766164,74.188228,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6261,14.77,74.81,Chauti village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6262,14.77,74.81,Chauti village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6263,14.77,74.83,Tarehalli village,Uttara Kannada,Yellapur,Soil,Slide,2020.0,,True,1
+6264,14.77,74.86,North of Kannur village,Uttara Kannada,Yellapur,Soil,Slide,2020.0,,True,1
+6265,14.77,74.82,Hosamane village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6266,14.77,74.81,Chauti village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6267,14.770642,74.163617,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6268,14.771761,74.162281,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6269,14.7782,74.6613,,Uttar Kannada,Sirsi,Debris,Slide,,,True,1
+6270,14.78,74.84,Onithotta village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6271,14.78,74.81,Chauti village,Uttara Kannada,Yellapur,Debris,Slide,,,True,1
+6272,14.78,74.88,Kundargi village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6273,14.7809,74.14655,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6274,14.781483,74.136114,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6275,14.79,74.95,Atbail village,Uttara Kannada,Mundgod,Soil,Slide,2020.0,,True,1
+6276,14.790583,74.115267,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6277,14.791131,74.116453,,Uttar Kannada,Karwar,Rock,Slide,,,True,1
+6278,14.8,74.81,Hitlalli village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6279,14.8,74.81,Hitlalli village,Uttara Kannada,Yellapur,Debris,Slide,2020.0,,True,1
+6280,14.8,74.75,"East of Ganeshpal village, Shivaganga
+Falls",Uttara Kannada,Yellapur,Debris,Slide,2020.0,,True,1
+6281,14.8,74.83,Tarehalli village,Uttara Kannada,Yellapur,Debris,Slide,2020.0,,True,1
+6282,14.803672,74.125169,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6283,14.81,74.81,Kummanmane village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6284,14.81,74.76,Harigadde-Arbail village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6285,14.82,74.81,Bidralli,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6286,14.834917,74.177044,,Uttar Kannada,Karwar,Rock,Slide,,,True,1
+6287,14.8361,74.6537,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6288,14.8376,74.4395,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6289,14.84,74.84,Onithotta village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6290,14.846669,74.183056,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6291,14.846883,74.182911,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6292,14.846883,74.182911,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6293,14.849875,74.179033,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6294,14.85,74.83,Hasangi village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6295,14.85,74.85,Devarkalahalli village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6296,14.853583,74.217447,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6297,14.857375,74.230567,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6298,14.873633,74.136217,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6299,14.8755,74.6543,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6300,14.88,74.76,Mankulli village,Uttara Kannada,Yellapur,Debris,Slide,2020.0,,True,1
+6301,14.88455,74.141756,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6302,14.886633,74.165033,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6303,14.8879,74.5624,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6304,14.889,74.5612,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6305,14.8908,74.6549,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6306,14.8935,74.6538,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6307,14.9,74.82,Anejaddi village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6308,14.9005,74.197283,,Uttar Kannada,Karwar,Rock,Slide,,,True,1
+6309,14.9021,74.5611,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6310,14.908917,74.20405,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6311,14.910767,74.098519,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6312,14.911914,74.101367,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6313,14.9304,74.3575,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6314,14.9354,74.3602,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6318,14.9413,74.3611,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6319,14.9449,74.3613,,Uttar Kannada,Karwar,Debris,Slide,,,True,1
+6327,14.974,74.5761,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6328,14.9854,74.5903,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6329,14.9972,74.6548,,Uttar Kannada,Yellapur,Debris,Slide,,,True,1
+6331,15.0,74.65,Bisgod,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6332,15.002611,74.359056,S of Badapohl,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6333,15.003167,74.358917,S of Badapohl,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6334,15.004667,74.358306,"3 km N of Anshi, SH 34",Uttar Kannada,Supa,Debris,Slide,,,True,1
+6335,15.012778,74.400333,Anshi-Ulavi Road,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6336,15.013111,74.402306,Anshi-Ulavi Road,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6337,15.013528,74.404222,3.5km SW of Nergali,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6338,15.01375,74.406167,2km W of Kodgali,Uttar Kannada,Supa,Rock,Slide,,,True,1
+6341,15.019861,74.498,1.2km NE of Kadargani,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6342,15.021,74.434361,1 km W of Khamshetadi,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6343,15.022417,74.497472,1km NE of Kadargani,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6344,15.02325,74.445278,2 km SE of Pasoli,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6345,15.03,74.56,Shivalli village,Uttara Kannada,Supa,Soil,Creep,2019.0,,True,1
+6347,15.04,74.55,Karkamane village,Uttara Kannada,Supa,Soil,Slide,2019.0,,True,1
+6348,15.04,74.64,Dhumma Gudda,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6349,15.04,74.64,Narasur village,Uttara Kannada,Yellapur,Soil,Slide,2019.0,,True,1
+6350,15.041722,74.349333,0.5 km W of Dudgali,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6351,15.05,74.63,Narsur village,Uttara Kannada,Yellapur,Debris,Slide,2019.0,,True,1
+6355,15.06,74.55,Nandigade village,Uttara Kannada,Supa,Soil,Slide,2019.0,,True,1
+6356,15.09,74.65,Ambikanagara (road to PH),Uttara Kannada,Dandeli,Debris,Flow,2019.0,,True,1
+6357,15.09,74.65,Ambikanagara (road to PH),Uttara Kannada,Dandeli,Debris,Flow,2019.0,,True,1
+6358,15.09,74.65,"KPCL Ghat Road, Ambikanagar",Uttara Kannada,Dandeli,Debris,Slide,,,True,1
+6359,15.09,74.65,"KPCL Ghat Road, Ambikanagar",Uttara Kannada,Dandeli,Debris,Slide,,,True,1
+6360,15.09,74.52,Near Kaneri village,Uttara Kannada,Supa,Debris,Slide,2019.0,,True,1
+6361,15.1,74.65,Ambikanagara (road to PH),Uttara Kannada,Dandeli,Debris,Flow,2019.0,,True,1
+6362,15.1,74.65,Ambikanagara (road to PH),Uttara Kannada,Dandeli,Debris,Flow,2019.0,,True,1
+6363,15.1,74.65,Ambikanagara (road to PH),Uttara Kannada,Dandeli,Debris,Flow,2019.0,,True,1
+6364,15.1,74.65,Ambikanagara (road to PH),Uttara Kannada,Dandeli,Debris,Slide,,,True,1
+6365,15.1,74.65,"KPCL Ghat Road, Ambikanagar",Uttara Kannada,Dandeli,Debris,Slide,,,True,1
+6366,15.108639,74.371556,3km E of Jhalavat,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6367,15.109667,74.369389,4 km SW of Kumbarwada,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6368,15.11,74.65,Ambikanagara (road to PH),Uttara Kannada,Dandeli,Debris,Flow,2019.0,,True,1
+6369,15.11,74.65,"KPCL Ghat Road, Ambikanagar",Uttara Kannada,Dandeli,Debris,Slide,2020.0,,True,1
+6372,15.148361,74.435333,2km N of Nangal,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6373,15.149139,74.445389,"0.5 km N of Devulli, SH 34",Uttar Kannada,Supa,Debris,Slide,,,True,1
+6374,15.149417,74.446028,1 km NE of Dewali,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6375,15.149444,74.447861,1 km NW of Dewali,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6376,15.17,74.63,Kulgi-Phansoli Road,Uttara Kannada,Dandeli,Debris,Slide,2020.0,,True,1
+6377,15.17,74.63,Kulgi-Phansoli Road,Uttara Kannada,Dandeli,Soil,Flow,2020.0,,True,1
+6379,15.187333,74.361389,2km NW of Terali,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6380,15.187667,74.361028,2km NW of Terali,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6381,15.19,74.55,Potoli village,Uttara Kannada,Supa,Debris,Slide,2019.0,,True,1
+6382,15.190278,74.498694,1 km NE of Chittegali,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6383,15.219278,74.386833,Near Tadaki village,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6384,15.22,74.54,Bapeli village,Uttara Kannada,Supa,Debris,Slide,2019.0,,True,1
+6385,15.220639,74.395472,2.2 km SW of Kanangaon,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6386,15.221361,74.399944,2km SW of Kanangaon,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6387,15.223417,74.398917,2km SW of Kanangaon,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6388,15.23,74.54,Kodli village,Uttara Kannada,Supa,Debris,Slide,2019.0,,True,1
+6389,15.263139,74.33325,Aldur village,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6393,15.281444,74.524583,Near Ganeshgudi,Uttar Kannada,Supa,Soil,Slide,,,True,1
+6394,15.282417,74.523472,"2.3 km West of Ganeshgudi, SH 34",Uttar Kannada,Supa,Debris,Slide,,,True,1
+6395,15.297722,74.509556,"2km NW of Ganeshgudi, SH 34",Uttar Kannada,Supa,Debris,Slide,,,True,1
+6396,15.310972,74.54075,"1 km SW of Usoda, SH 28",Uttar Kannada,Supa,Debris,Slide,,,True,1
+6397,15.321111,74.562417,2 km SE of Shingargaon.,Uttar Kannada,Supa,Soil,Slide,,,True,1
+6398,15.324842,74.382472,Tadki-Kunang village,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6399,15.327206,74.380369,Tadki-Kunang village,Uttar Kannada,Supa,Debris,Flow,,,True,1
+6401,15.347667,74.348778,Kuvesi village,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6409,15.398753,74.338233,Castle rock,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6438,15.423686,74.279558,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Debris,Slump,,,True,1
+6439,15.425225,74.279814,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6440,15.428328,74.285953,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Rock,Slide,,,True,1
+6441,15.428539,74.286106,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Rock,Slide,,,True,1
+6442,15.429256,74.286292,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6443,15.429928,74.286067,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6444,15.430053,74.289003,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Rock,Slide,,,True,1
+6445,15.430431,74.286019,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Rock,Slide,,,True,1
+6446,15.431808,74.291431,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Debris,Slump,,,True,1
+6448,15.438408,74.300336,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Debris,Slide,,,True,1
+6449,15.438594,74.299819,Anmod-Mollem Ghat road,Uttar Kannada,Supa,Rock,Slide,,,True,1
+33801,14.809896,74.14158063,,Uttara Kannada,Karwar,Debris,Slide,,01-01-2001 00:00,True,1
+33903,14.781677,74.136913,--,Uttara Kannada,Karwar,Debris,Slide,,Old landslide,True,1
+33904,14.782055,74.138237,--,Uttara Kannada,Karwar,Debris,Slide,,Initiated in 07/2024,True,1
+33905,14.782712,74.13883,--,Uttara Kannada,Karwar,Debris,Slide,,Initiated on 07/2024,True,1
+33906,14.783218,74.139477,--,Uttara Kannada,Karwar,Debris,Slide,,Initiated prior to 2024,True,1
+33907,14.78353,74.140167,--,Uttara Kannada,Karwar,Debris,Slide,,Initiated during 2022,True,1
+33908,14.783522,74.140903,--,Uttara Kannada,Karwar,Debris,Slide,,"3rd week of July
+2024",True,1
+33909,14.783217,74.141485,--,Uttara Kannada,Karwar,Debris,Slide,,"2024, July",True,1
+33910,14.781229,74.146864,--,Uttara Kannada,Karwar,Rock,Fall,,,True,1
+33911,14.759265,74.234887,--,Uttara Kannada,Karwar,Debris,Slide,,,True,1
+33912,14.749197,74.248513,--,Uttara Kannada,Karwar,Debris,Slide,,Initiated during 2024,True,1
+33913,14.745973,74.25133,--,Uttara Kannada,Karwar,Rock,Slide,,,True,1
+33914,14.602864,74.362828,--,Uttara Kannada,Ankola,Debris,Slide,,2023-08-01 00:00:00,True,1
+33915,14.582058,74.381403,--,Uttara Kannada,Ankola,Debris,Slide,,"Initiated prior to
+2024, Reactivated on
+2024",True,1
+33916,14.580318,74.38286,--,Uttara Kannada,Ankola,Soil,Slide,,"Initiated prior to
+2024, Reactivated on
+2024",True,1
+33918,14.513155,74.411225,--,Uttara Kannada,Kumta,Debris,Flow,,"Reactivation on
+18/07/2024",True,1
+33919,14.470933,74.439445,--,Uttara Kannada,Kumta,Debris,Slide,,Reactivated on 2024,True,1
+33920,14.457233,74.438342,--,Uttara Kannada,Kumta,Debris,Slide,,,True,1
+33922,14.603554,74.371219,Shirur Slide,Uttara Kannada,Ankola,Debris,Flow,,"Initiation-16-07-2024,
+08:30 am",True,1
+33923,14.539822,74.348515,Moolangi School slide,Uttara Kannada,Kumta,Soil,Slide,,2024-07-15 00:00:00,True,1
+33924,14.539402,74.312368,Ramatheertha temple slide,Uttara Kannada,Kumta,Debris,Slide,,"Initiated on
+16/07/2024",True,1
+33925,14.553255,74.359167,Nil,Uttara Kannada,Kumta,Debris,Slide,,"Initiated on
+16/07/2024",True,1
+33926,14.604261,74.357595,Nil,Uttara Kannada,Ankola,Debris,Slide,,Initiated on July 2024,True,1
+33927,14.480271,74.437881,Nil,Uttara Kannada,Kumta,Debris,Subsidence,,,True,1
+33928,14.546835,74.357823,--,Uttara Kannada,Kumta,Debris,Slide,,"Initiated on
+16/07/2024",True,1
+33929,14.590067,74.566353,Yana temple slide,Uttara Kannada,Kumta,Debris,Slide,,"Reactivated on
+19/07/2024",True,1
+33930,14.42279,74.56534,Bastikeri slide,Uttara Kannada,Kumta,Debris,Slide,,"Initiated on
+19/07/2024",True,1
