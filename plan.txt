@@ -1,6 +1,0 @@
-Day-wise implementation plan
-
-
-Day 12: Apply the trained stacked ensemble to the full feature_stack.tif (every pixel, not just sample points) → produce a susceptibility probability raster.
-Day 13: Convert raster to an interactive map (e.g. Folium/Leaflet or QGIS2Web) — risk classes (very low/low/moderate/high/very high), legend, base layers, taluk boundaries overlaid.
-Day 14 (buffer): Polish — hover tooltips, styling, export as standalone HTML for submission.
