@@ -1,0 +1,182 @@
+# Multi-Model Decision Intelligence System for Landslide Risk Management
+# Central configuration. All paths are relative to the project root
+# (the directory containing this config/ folder). No hardcoded absolute
+# paths should appear anywhere in src/ or scripts/ — everything routes
+# through this file so the project runs on any machine.
+
+project:
+  name: "landslide-mmdis-uttara-kannada"
+  crs: "EPSG:32643"          # UTM Zone 43N — used throughout for all vector/raster ops
+  raster_resolution_m: 30.463 # actual pixel size of the aligned raster grid (see data_audit notes)
+  random_state: 42
+
+paths:
+  data_final_csv: "data/final/training_dataset_final.csv"
+  metadata_lookup_csv: "models/metadata_lookup.csv"
+  model_df_csv: "models/model_df_day1.csv"
+  split_csv: "models/splits/train_test_split.csv"
+
+  raw:
+    landslide_inventory: "data/samples/uttara_kannada_landslides_verified.shp"
+    negative_points: "data/samples/negative_points.shp"
+    boundary: "data/raw/boundary/uttara_kannada_boundary.shp"
+
+  rasters_processed_dir: "data/processed"
+  # canonical aligned raster per conditioning factor — the grid all 14 factors
+  # are resampled onto (5554 x 3738, 30.463m, EPSG:32643, bounds
+  # 397835,1539148 - 511704,1708337). aspect is derived into sin/cos at
+  # prediction time from aspect_uk.tif, not stored separately.
+  factor_rasters:
+    elevation: "data/processed/dem_filled.tif"
+    slope: "data/processed/slope_uk.tif"
+    aspect: "data/processed/aspect_uk.tif"
+    plan_curv: "data/processed/plan_curv_uk.tif"
+    profile_curv: "data/processed/profile_curv_uk.tif"
+    TWI: "data/processed/TWI_uk.tif"
+    SPI: "data/processed/SPI_uk.tif"
+    dist_drainage: "data/processed/dist_to_drainage.tif"
+    dist_road: "data/processed/dist_to_road.tif"
+    dist_fault: "data/processed/dist_to_fault.tif"
+    NDVI: "data/processed/NDVI_uk_aligned.tif"
+    LULC: "data/processed/LULC_uk_aligned.tif"
+    lithology: "data/processed/lithology_uk.tif"
+    rainfall: "data/processed/rainfall_uk_5yr_avg_aligned.tif"
+
+  roads: "data/processed/roads_uk.shp"
+
+  models_dir: "models"
+  models_base_dir: "models/base"
+  models_meta_dir: "models/meta"
+  models_oof_dir: "models/oof"
+  models_pipelines_dir: "models/pipelines"
+
+  outputs_dir: "outputs"
+  outputs_metrics_dir: "outputs/metrics"
+  outputs_figures_dir: "outputs/figures"
+  outputs_predictions_dir: "outputs/predictions"
+  outputs_maps_dir: "outputs/maps"
+
+  results_shap_dir: "results/shap"
+  gis_output_dir: "gis_output"
+
+data:
+  factor_columns:
+    - elevation
+    - slope
+    - plan_curv
+    - profile_curv
+    - TWI
+    - SPI_log
+    - dist_drainage
+    - dist_road
+    - dist_fault
+    - NDVI
+    - LULC
+    - lithology
+    - rainfall
+    - aspect_sin
+    - aspect_cos
+  target_column: label
+  categorical_columns: [LULC, lithology]
+  continuous_columns:
+    - elevation
+    - slope
+    - plan_curv
+    - profile_curv
+    - TWI
+    - SPI_log
+    - dist_drainage
+    - dist_road
+    - dist_fault
+    - NDVI
+    - rainfall
+    - aspect_sin
+    - aspect_cos
+  # SPI is extremely right-skewed in the raw data (median ~11, max ~2.25M).
+  # log1p-transformed at preprocessing time; SPI_log replaces SPI everywhere
+  # a "continuous" feature list is used. Raw SPI is never fed to a model.
+  spi_log_transform: true
+  drop_negative_elevation: true
+
+split:
+  test_size: 0.20
+  # the existing locked split (models/splits/train_test_split.csv) is
+  # REUSED, not regenerated — it was already correctly stratified, seeded,
+  # and never touched by any prior training/tuning step (verified in audit).
+  reuse_existing_split: true
+
+cv:
+  stratified:
+    n_splits: 5
+    shuffle: true
+  spatial:
+    method: "spatial_block_kmeans"   # see src/validation/spatial_cv.py for rationale
+    n_splits: 5
+    n_blocks: 40                     # points are grouped into ~40 spatial blocks via KMeans on (X,Y), then blocks are assigned to folds
+
+imbalance:
+  method: "SMOTEENN"
+  apply_inside_cv_fold: true
+  apply_to_test: false
+
+models:
+  random_forest:
+    n_estimators: 300
+    max_depth: null
+    random_state: 42
+  xgboost:
+    n_estimators: 300
+    max_depth: 6
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+    random_state: 42
+  catboost:
+    iterations: 300
+    depth: 6
+    learning_rate: 0.05
+    random_state: 42
+  svm:
+    kernel: rbf
+    C: 1.0
+    gamma: scale
+    probability: true
+    random_state: 42
+  ann:
+    hidden_units: [64, 32]
+    dropout: 0.3
+    learning_rate: 0.001
+    epochs: 200
+    batch_size: 32
+    early_stopping_patience: 15
+    random_state: 42
+
+calibration:
+  methods_to_try: ["sigmoid", "isotonic"]
+  # calibration is only adopted if it improves Brier score on a held-out
+  # inner split relative to the uncalibrated model — never applied blindly.
+
+mapping:
+  chunk_rows: 256   # raster prediction is windowed row-block-wise to bound memory
+  susceptibility_classes:
+    very_low: [0.0, 0.2]
+    low: [0.2, 0.4]
+    moderate: [0.4, 0.6]
+    high: [0.6, 0.8]
+    very_high: [0.8, 1.0]
+
+rainfall_scenarios:
+  # experimental, model-based scenarios only — NOT climate projections
+  scenarios:
+    baseline: 0.0
+    plus_10pct: 0.10
+    plus_20pct: 0.20
+    plus_30pct: 0.30
+    extreme_plus_50pct: 0.50
+
+exposure:
+  # only exposure layer available in this repo is the OSM-derived roads
+  # layer (data/processed/roads_uk.shp). No settlements/buildings/critical
+  # facilities data exists — this is documented as a limitation, not
+  # silently assumed away.
+  road_buffer_distances_m: [30, 100, 250, 500]

@@ -1,0 +1,16 @@
+{
+  "base_model_order": [
+    "rf",
+    "xgb",
+    "cb",
+    "svm",
+    "ann"
+  ],
+  "best_C": 0.1,
+  "calibration_method": "isotonic",
+  "calibration_brier_scores": {
+    "none": 0.045197809792552335,
+    "sigmoid": 0.045894033528813036,
+    "isotonic": 0.044040675834990384
+  }
+}

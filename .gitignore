@@ -2,3 +2,10 @@
 ./note.md
 ./script.py
 
+# training-run scratch/log output (not a deliverable)
+catboost_info/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
